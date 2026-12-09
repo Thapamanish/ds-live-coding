@@ -1,5 +1,7 @@
-# Live coding practice
+# Live Coding Practice Placeholder
 
-> **Retired.** This placeholder is kept for historical reference.
+**Status** · Archived.
 
-This repository was created as a placeholder for live coding practice. The original default branch contains a Git ignore file and no exercise source or runnable application.
+This repository was created for live coding practice. The original snapshot contains a Git ignore file. No exercise source, implementation, or runnable demo was committed.
+
+For a worked practice example, see the [Java DSA Question Bank](https://github.com/Thapamanish/java-dsa-question-bank).
